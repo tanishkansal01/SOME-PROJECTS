@@ -23,6 +23,14 @@ A collection of small, dependency-free Python 3 CLI mini-projects.
 | 15 | Hangman Game | `projects/15-hangman/hangman.py` | `python3 projects/15-hangman/hangman.py` |
 | 16 | Terminal Stopwatch | `projects/16-stopwatch/stopwatch.py` | `python3 projects/16-stopwatch/stopwatch.py` |
 | 17 | Markdown TOC Generator | `projects/17-markdown-toc/toc.py` | `python3 projects/17-markdown-toc/toc.py README.md` |
+| 18 | Rock-Paper-Scissors | `projects/18-rock-paper-scissors/rps.py` | `python3 projects/18-rock-paper-scissors/rps.py` |
+| 19 | BMI Calculator | `projects/19-bmi-calculator/bmi.py` | `python3 projects/19-bmi-calculator/bmi.py 70 175` |
+| 20 | Palindrome Checker | `projects/20-palindrome-checker/palindrome.py` | `python3 projects/20-palindrome-checker/palindrome.py "racecar"` |
+| 21 | Anagram Checker | `projects/21-anagram-checker/anagram.py` | `python3 projects/21-anagram-checker/anagram.py listen silent` |
+| 22 | Prime Number Tools | `projects/22-prime-tools/primes.py` | `python3 projects/22-prime-tools/primes.py list 50` |
+| 23 | Roman Numeral Converter | `projects/23-roman-numerals/roman.py` | `python3 projects/23-roman-numerals/roman.py 1994` |
+| 24 | JSON Formatter | `projects/24-json-formatter/json_fmt.py` | `python3 projects/24-json-formatter/json_fmt.py data.json` |
+| 25 | CSV to JSON Converter | `projects/25-csv-to-json/csv2json.py` | `python3 projects/25-csv-to-json/csv2json.py data.csv` |
 
 ## Requirements
 
