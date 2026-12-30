@@ -96,6 +96,23 @@ A collection of small, dependency-free Python 3 CLI mini-projects.
 | 88 | RPN Calculator | `projects/88-rpn-calculator/rpn.py` | `python3 projects/88-rpn-calculator/rpn.py "3 4 + 2 *"` |
 | 89 | LRU Cache Demo | `projects/89-lru-cache/lru.py` | `python3 projects/89-lru-cache/lru.py` |
 | 90 | Graph BFS Shortest Path | `projects/90-graph-bfs/bfs.py` | `python3 projects/90-graph-bfs/bfs.py` |
+| 91 | Graph DFS & Cycle Check | `projects/91-graph-dfs/dfs.py` | `python3 projects/91-graph-dfs/dfs.py` |
+| 92 | Topological Sort (Kahn) | `projects/92-toposort/toposort.py` | `python3 projects/92-toposort/toposort.py` |
+| 93 | Dijkstra Shortest Path | `projects/93-dijkstra/dijkstra.py` | `python3 projects/93-dijkstra/dijkstra.py` |
+| 94 | Union-Find (DSU) | `projects/94-union-find/dsu.py` | `python3 projects/94-union-find/dsu.py` |
+| 95 | Trie Autocomplete | `projects/95-trie-search/trie.py` | `python3 projects/95-trie-search/trie.py` |
+| 96 | Binary Min-Heap | `projects/96-priority-queue/min_heap.py` | `python3 projects/96-priority-queue/min_heap.py` |
+| 97 | Circular Ring Buffer | `projects/97-ring-buffer/ring_buffer.py` | `python3 projects/97-ring-buffer/ring_buffer.py` |
+| 98 | Bloom Filter | `projects/98-bloom-filter/bloom.py` | `python3 projects/98-bloom-filter/bloom.py` |
+| 99 | Binary Search Tree | `projects/99-bst/bst.py` | `python3 projects/99-bst/bst.py` |
+| 100 | Singly Linked List | `projects/100-linked-list/linked_list.py` | `python3 projects/100-linked-list/linked_list.py` |
+| 101 | Moving Average CLI | `projects/101-moving-average/moving_avg.py` | `python3 projects/101-moving-average/moving_avg.py -w 3 1 2 3 4 5` |
+| 102 | Percentile CLI | `projects/102-percentiles/percentile.py` | `python3 projects/102-percentiles/percentile.py 90 10 20 30 40 50` |
+| 103 | Vector Math & Cosine Sim | `projects/103-vector-math/vectors.py` | `python3 projects/103-vector-math/vectors.py` |
+| 104 | Pascal's Triangle CLI | `projects/104-pascal-triangle/pascal.py` | `python3 projects/104-pascal-triangle/pascal.py 6` |
+| 105 | Collatz Sequence CLI | `projects/105-collatz/collatz.py` | `python3 projects/105-collatz/collatz.py 27` |
+| 106 | Armstrong Number Checker | `projects/106-armstrong/armstrong.py` | `python3 projects/106-armstrong/armstrong.py 153` |
+| 107 | Perfect Number Checker | `projects/107-perfect-number/perfect.py` | `python3 projects/107-perfect-number/perfect.py 28` |
 
 ## Requirements
 
