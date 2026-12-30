@@ -31,6 +31,15 @@ A collection of small, dependency-free Python 3 CLI mini-projects.
 | 23 | Roman Numeral Converter | `projects/23-roman-numerals/roman.py` | `python3 projects/23-roman-numerals/roman.py 1994` |
 | 24 | JSON Formatter | `projects/24-json-formatter/json_fmt.py` | `python3 projects/24-json-formatter/json_fmt.py data.json` |
 | 25 | CSV to JSON Converter | `projects/25-csv-to-json/csv2json.py` | `python3 projects/25-csv-to-json/csv2json.py data.csv` |
+| 26 | Morse Code Translator | `projects/26-morse-code/morse.py` | `python3 projects/26-morse-code/morse.py encode "SOS"` |
+| 27 | URL Parser | `projects/27-url-parser/url_info.py` | `python3 projects/27-url-parser/url_info.py "https://example.com?a=1"` |
+| 28 | Password Strength Auditor | `projects/28-password-checker/strength.py` | `python3 projects/28-password-checker/strength.py "MyPass!123"` |
+| 29 | Matrix Calculator | `projects/29-matrix-calculator/matrix.py` | `python3 projects/29-matrix-calculator/matrix.py` |
+| 30 | Markdown Stripper | `projects/30-markdown-stripper/strip_md.py` | `python3 projects/30-markdown-stripper/strip_md.py README.md` |
+| 31 | IPv4 Subnet Calculator | `projects/31-ip-subnet-calc/subnet.py` | `python3 projects/31-ip-subnet-calc/subnet.py 192.168.1.0/24` |
+| 32 | Log Summarizer | `projects/32-log-summarizer/log_summary.py` | `python3 projects/32-log-summarizer/log_summary.py app.log` |
+| 33 | Flashcards CLI | `projects/33-flashcards/flashcards.py` | `python3 projects/33-flashcards/flashcards.py` |
+| 34 | Color Converter | `projects/34-color-converter/colors.py` | `python3 projects/34-color-converter/colors.py "#ff5733"` |
 
 ## Requirements
 
