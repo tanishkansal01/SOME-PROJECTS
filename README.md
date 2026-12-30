@@ -14,6 +14,15 @@ A collection of small, dependency-free Python 3 CLI mini-projects.
 | 06 | Expense Tracker | `projects/06-expense-tracker/expenses.py` | `python3 projects/06-expense-tracker/expenses.py summary` |
 | 07 | Pomodoro Timer | `projects/07-pomodoro-timer/pomodoro.py` | `python3 projects/07-pomodoro-timer/pomodoro.py -w 25 -b 5` |
 | 08 | Text Analyzer | `projects/08-text-analyzer/analyzer.py` | `python3 projects/08-text-analyzer/analyzer.py -t "Hello world!"` |
+| 09 | Tic-Tac-Toe | `projects/09-tic-tac-toe/tic_tac_toe.py` | `python3 projects/09-tic-tac-toe/tic_tac_toe.py` |
+| 10 | Countdown Timer | `projects/10-countdown-timer/countdown.py` | `python3 projects/10-countdown-timer/countdown.py 01:30` |
+| 11 | Dice Roller | `projects/11-dice-roller/dice.py` | `python3 projects/11-dice-roller/dice.py 2d6+3 d20` |
+| 12 | Trivia Quiz CLI | `projects/12-quiz-cli/quiz.py` | `python3 projects/12-quiz-cli/quiz.py` |
+| 13 | Caesar Cipher | `projects/13-caesar-cipher/cipher.py` | `python3 projects/13-caesar-cipher/cipher.py encrypt 3 "Hello"` |
+| 14 | Base Converter | `projects/14-base-converter/base_conv.py` | `python3 projects/14-base-converter/base_conv.py 255 dec hex` |
+| 15 | Hangman Game | `projects/15-hangman/hangman.py` | `python3 projects/15-hangman/hangman.py` |
+| 16 | Terminal Stopwatch | `projects/16-stopwatch/stopwatch.py` | `python3 projects/16-stopwatch/stopwatch.py` |
+| 17 | Markdown TOC Generator | `projects/17-markdown-toc/toc.py` | `python3 projects/17-markdown-toc/toc.py README.md` |
 
 ## Requirements
 
