@@ -63,6 +63,20 @@ A collection of small, dependency-free Python 3 CLI mini-projects.
 | 55 | Date Difference CLI | `projects/55-date-diff/date_diff.py` | `python3 projects/55-date-diff/date_diff.py 2026-01-01` |
 | 56 | Letter Frequency CLI | `projects/56-letter-freq/letter_freq.py` | `python3 projects/56-letter-freq/letter_freq.py "hello world"` |
 | 57 | CSV Column Stats | `projects/57-csv-stats/csv_stats.py` | `python3 projects/57-csv-stats/csv_stats.py data.csv score` |
+| 58 | Email Validator | `projects/58-email-validator/email_check.py` | `python3 projects/58-email-validator/email_check.py user@example.com` |
+| 59 | ISBN Validator | `projects/59-isbn-validator/isbn.py` | `python3 projects/59-isbn-validator/isbn.py 0-306-40615-2` |
+| 60 | Luhn Checksum | `projects/60-luhn-checker/luhn.py` | `python3 projects/60-luhn-checker/luhn.py 79927398713` |
+| 61 | RLE Encoder | `projects/61-rle-encoder/rle.py` | `python3 projects/61-rle-encoder/rle.py encode AAABBC` |
+| 62 | ROT13 CLI | `projects/62-rot13/rot13.py` | `python3 projects/62-rot13/rot13.py "Hello"` |
+| 63 | Vigenere Cipher | `projects/63-vigenere-cipher/vigenere.py` | `python3 projects/63-vigenere-cipher/vigenere.py encrypt KEY "Hello"` |
+| 64 | Hamming Distance | `projects/64-hamming-distance/hamming.py` | `python3 projects/64-hamming-distance/hamming.py karolin kathrin` |
+| 65 | Edit Distance | `projects/65-edit-distance/edit_dist.py` | `python3 projects/65-edit-distance/edit_dist.py kitten sitting` |
+| 66 | Binary Search Demo | `projects/66-binary-search/bsearch.py` | `python3 projects/66-binary-search/bsearch.py 7 1 3 5 7 9` |
+| 67 | Sort Comparator | `projects/67-sort-compare/sort_cmp.py` | `python3 projects/67-sort-compare/sort_cmp.py` |
+| 68 | CSV to Markdown | `projects/68-csv-to-md/csv2md.py` | `python3 projects/68-csv-to-md/csv2md.py data.csv` |
+| 69 | JSON Flattener | `projects/69-json-flatten/json_flat.py` | `python3 projects/69-json-flatten/json_flat.py data.json` |
+| 70 | SemVer Comparator | `projects/70-semver-tool/semver.py` | `python3 projects/70-semver-tool/semver.py 1.9.0 1.10.0` |
+| 71 | HTTP Status Lookup | `projects/71-http-status/http_info.py` | `python3 projects/71-http-status/http_info.py 404` |
 
 ## Requirements
 
