@@ -49,6 +49,20 @@ A collection of small, dependency-free Python 3 CLI mini-projects.
 | 41 | Base64 CLI | `projects/41-base64-cli/b64.py` | `python3 projects/41-base64-cli/b64.py encode "hello"` |
 | 42 | Diff Checker | `projects/42-diff-checker/diff_tool.py` | `python3 projects/42-diff-checker/diff_tool.py a.txt b.txt` |
 | 43 | UUID v4 Generator | `projects/43-uuid-generator/uuid_gen.py` | `python3 projects/43-uuid-generator/uuid_gen.py -n 3` |
+| 44 | GCD / LCM Calculator | `projects/44-gcd-lcm/gcd_lcm.py` | `python3 projects/44-gcd-lcm/gcd_lcm.py 12 18` |
+| 45 | Temperature Analyzer | `projects/45-temp-analyzer/temp_stats.py` | `python3 projects/45-temp-analyzer/temp_stats.py temps.csv` |
+| 46 | Tip & Bill Splitter | `projects/46-tip-splitter/tip.py` | `python3 projects/46-tip-splitter/tip.py 100 -t 15 -p 4` |
+| 47 | Morse Code Quiz | `projects/47-morse-quiz/morse_quiz.py` | `python3 projects/47-morse-quiz/morse_quiz.py` |
+| 48 | Cron Explainer | `projects/48-cron-explainer/cron_info.py` | `python3 projects/48-cron-explainer/cron_info.py "*/15 * * * *"` |
+| 49 | JWT Decoder | `projects/49-jwt-decoder/jwt_info.py` | `python3 projects/49-jwt-decoder/jwt_info.py <token>` |
+| 50 | Regex Tester | `projects/50-regex-tester/regex_test.py` | `python3 projects/50-regex-tester/regex_test.py "\d+" "a1b2"` |
+| 51 | IPv4 CIDR Checker | `projects/51-ip-checker/ip_check.py` | `python3 projects/51-ip-checker/ip_check.py 10.0.1.5 10.0.0.0/16` |
+| 52 | `.env` Validator | `projects/52-env-validator/env_check.py` | `python3 projects/52-env-validator/env_check.py .env` |
+| 53 | ASCII Tree CLI | `projects/53-tree-cli/tree.py` | `python3 projects/53-tree-cli/tree.py . -d 2` |
+| 54 | Text Wrapper | `projects/54-text-wrapper/wrap.py` | `python3 projects/54-text-wrapper/wrap.py notes.txt -w 72` |
+| 55 | Date Difference CLI | `projects/55-date-diff/date_diff.py` | `python3 projects/55-date-diff/date_diff.py 2026-01-01` |
+| 56 | Letter Frequency CLI | `projects/56-letter-freq/letter_freq.py` | `python3 projects/56-letter-freq/letter_freq.py "hello world"` |
+| 57 | CSV Column Stats | `projects/57-csv-stats/csv_stats.py` | `python3 projects/57-csv-stats/csv_stats.py data.csv score` |
 
 ## Requirements
 
