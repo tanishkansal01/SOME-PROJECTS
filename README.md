@@ -40,6 +40,15 @@ A collection of small, dependency-free Python 3 CLI mini-projects.
 | 32 | Log Summarizer | `projects/32-log-summarizer/log_summary.py` | `python3 projects/32-log-summarizer/log_summary.py app.log` |
 | 33 | Flashcards CLI | `projects/33-flashcards/flashcards.py` | `python3 projects/33-flashcards/flashcards.py` |
 | 34 | Color Converter | `projects/34-color-converter/colors.py` | `python3 projects/34-color-converter/colors.py "#ff5733"` |
+| 35 | Fibonacci CLI | `projects/35-fibonacci/fib.py` | `python3 projects/35-fibonacci/fib.py list 10` |
+| 36 | Statistics CLI | `projects/36-stats-cli/stats_cli.py` | `python3 projects/36-stats-cli/stats_cli.py 10 20 30` |
+| 37 | File Hasher | `projects/37-file-hasher/hasher.py` | `python3 projects/37-file-hasher/hasher.py -t "hello"` |
+| 38 | Slug Generator | `projects/38-slug-generator/slugify.py` | `python3 projects/38-slug-generator/slugify.py "Hello World!"` |
+| 39 | Word Scramble | `projects/39-word-scramble/scramble.py` | `python3 projects/39-word-scramble/scramble.py` |
+| 40 | Calendar Tool | `projects/40-calendar-tool/cal_tool.py` | `python3 projects/40-calendar-tool/cal_tool.py 2026 12` |
+| 41 | Base64 CLI | `projects/41-base64-cli/b64.py` | `python3 projects/41-base64-cli/b64.py encode "hello"` |
+| 42 | Diff Checker | `projects/42-diff-checker/diff_tool.py` | `python3 projects/42-diff-checker/diff_tool.py a.txt b.txt` |
+| 43 | UUID v4 Generator | `projects/43-uuid-generator/uuid_gen.py` | `python3 projects/43-uuid-generator/uuid_gen.py -n 3` |
 
 ## Requirements
 
