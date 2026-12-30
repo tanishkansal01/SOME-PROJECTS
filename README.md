@@ -77,6 +77,25 @@ A collection of small, dependency-free Python 3 CLI mini-projects.
 | 69 | JSON Flattener | `projects/69-json-flatten/json_flat.py` | `python3 projects/69-json-flatten/json_flat.py data.json` |
 | 70 | SemVer Comparator | `projects/70-semver-tool/semver.py` | `python3 projects/70-semver-tool/semver.py 1.9.0 1.10.0` |
 | 71 | HTTP Status Lookup | `projects/71-http-status/http_info.py` | `python3 projects/71-http-status/http_info.py 404` |
+| 72 | Combinatorics CLI | `projects/72-combinatorics/comb.py` | `python3 projects/72-combinatorics/comb.py comb 5 2` |
+| 73 | Quadratic Solver | `projects/73-quadratic-solver/quadratic.py` | `python3 projects/73-quadratic-solver/quadratic.py 1 -3 2` |
+| 74 | Compound Interest | `projects/74-compound-interest/interest.py` | `python3 projects/74-compound-interest/interest.py 1000 10 5` |
+| 75 | Loan EMI Calculator | `projects/75-loan-emi/emi.py` | `python3 projects/75-loan-emi/emi.py 50000 9 24` |
+| 76 | Savings Goal CLI | `projects/76-savings-goal/savings.py` | `python3 projects/76-savings-goal/savings.py 10000 500` |
+| 77 | Base32 CLI | `projects/77-base32-cli/b32.py` | `python3 projects/77-base32-cli/b32.py encode "hello"` |
+| 78 | URL Codec CLI | `projects/78-url-codec/url_codec.py` | `python3 projects/78-url-codec/url_codec.py encode "a b&c"` |
+| 79 | HTML Entity Escape | `projects/79-html-escape/html_esc.py` | `python3 projects/79-html-escape/html_esc.py escape "<b>hi</b>"` |
+| 80 | INI to JSON CLI | `projects/80-ini-to-json/ini2json.py` | `python3 projects/80-ini-to-json/ini2json.py config.ini` |
+| 81 | XML Tag Inspector | `projects/81-xml-inspector/xml_info.py` | `python3 projects/81-xml-inspector/xml_info.py file.xml` |
+| 82 | Line Counter (LOC) | `projects/82-loc-counter/loc.py` | `python3 projects/82-loc-counter/loc.py script.py` |
+| 83 | Duplicate Line Finder | `projects/83-duplicate-lines/dups.py` | `python3 projects/83-duplicate-lines/dups.py notes.txt` |
+| 84 | Word Ranker | `projects/84-word-ranker/ranker.py` | `python3 projects/84-word-ranker/ranker.py "python code python"` |
+| 85 | Pangram Checker | `projects/85-pangram-checker/pangram.py` | `python3 projects/85-pangram-checker/pangram.py "The quick brown fox..."` |
+| 86 | Isogram Checker | `projects/86-isogram-checker/isogram.py` | `python3 projects/86-isogram-checker/isogram.py lumberjacks` |
+| 87 | Bracket Validator | `projects/87-bracket-validator/brackets.py` | `python3 projects/87-bracket-validator/brackets.py "([{}])"` |
+| 88 | RPN Calculator | `projects/88-rpn-calculator/rpn.py` | `python3 projects/88-rpn-calculator/rpn.py "3 4 + 2 *"` |
+| 89 | LRU Cache Demo | `projects/89-lru-cache/lru.py` | `python3 projects/89-lru-cache/lru.py` |
+| 90 | Graph BFS Shortest Path | `projects/90-graph-bfs/bfs.py` | `python3 projects/90-graph-bfs/bfs.py` |
 
 ## Requirements
 
